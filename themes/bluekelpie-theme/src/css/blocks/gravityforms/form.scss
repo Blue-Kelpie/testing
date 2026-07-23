@@ -1,0 +1,6 @@
+@use "../../utils/index.scss" as *;
+@use "../../plugins/gravity-forms.scss" as *;
+
+div.gform_wrapper {
+	@include gravity-form;
+}
